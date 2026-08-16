@@ -1,4 +1,4 @@
-# 🤖 Misión 28: El Candado del Dueño
+# 🤖 Operación Hangar Blindado
 
 **Módulo:** Backend — Datos reales y usuarios (cierre de módulo)
 **Dificultad:** 🔴 Avanzado
